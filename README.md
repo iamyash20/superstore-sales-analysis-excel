@@ -1,5 +1,6 @@
 # Superstore Sales & Shipping Analysis Dashboard (Microsoft Excel)
 
+<img width="1354" height="762" alt="Dashboard" src="https://github.com/user-attachments/assets/22b576ad-0456-4c67-91f9-4846f2fc69c2" />
 
 
 ## Project Overview
